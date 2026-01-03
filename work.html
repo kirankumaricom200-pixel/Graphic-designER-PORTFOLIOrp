@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio work of Abhay R - Graphic Designer and Developer."
+    />
+    <title>Work | Abhay R</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+            <img src="logo.png" alt="Abhay R" style="height: 40px; display: inline-block; vertical-align: middle;">
+        </a>
+        <button class="hamburger" aria-label="Toggle Navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="work.html" class="active-link">Work</a></li>
+            <li><a href="contact.html" class="btn btn-sm">Contact</a></li>
+            <li class="theme-switcher">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">🌙</button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Portfolio Section -->
+    <section class="section portfolio page-section" id="portfolio">
+      <div class="container">
+        <h2 class="section-title">Recent Work</h2>
+        <div class="portfolio-grid">
+          <div class="card portfolio-item">
+            <div class="portfolio-placeholder">Thumbnail Design</div>
+          </div>
+          <div class="card portfolio-item">
+            <div class="portfolio-placeholder">App UI Screen</div>
+          </div>
+          <div class="card portfolio-item">
+            <div class="portfolio-placeholder">Web Layout</div>
+          </div>
+          <div class="card portfolio-item">
+            <div class="portfolio-placeholder">Brand Identity</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-logo">Abhay R</div>
+        <p class="copyright">&copy; 2026 Abhay R. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
